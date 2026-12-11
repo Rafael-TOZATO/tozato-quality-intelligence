@@ -1,2 +1,2 @@
 [tool.vercel]
-entrypoint = "api/answer.py"
+entrypoint = "api.answer:handler"
