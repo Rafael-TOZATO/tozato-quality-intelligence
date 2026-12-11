@@ -52,8 +52,8 @@ O **TOZATO QUALITY INTELLIGENCE** é um protótipo de assistente de consulta té
 ```mermaid
 flowchart TD
  A[Usuário] --> B[Interface Streamlit]
- B --> C[Normalização da consulta]
- C --> D[Recuperação lexical]
+ B --> C[Normalização de consulta em português]
+ C --> D[Recuperação lexical e priorização por identificador]
  D --> E[Base JSON e CSV]
  E --> F{Evidência suficiente?}
  F -->|Sim| G[Resposta com fonte]
@@ -62,14 +62,14 @@ flowchart TD
  H --> B
 ```
 
-A versão atual utiliza recuperação lexical determinística em Python. **Não há integração ativa com LLM ou API generativa nesta versão.** As regras comportamentais estão documentadas para orientar futura integração, preservando evidência, rastreabilidade e abstenção.
+A versão atual utiliza recuperação lexical determinística em Python, com normalização de acentos, busca por identificadores e critérios explícitos de abstenção. **Não há integração ativa com LLM ou API generativa nesta versão.** Portanto, o sistema é um assistente de consulta estruturada, não um chatbot generativo.
 
 ## Demonstração
 
 | Consulta | Comportamento esperado |
 |---|---|
 | Como tratar um produto não conforme? | Recupera POP-001 e identifica a fonte |
-| Consulte a NC-001 e informe o lote | Retorna registro, lote e resultado |
+| Consulte a NC-002 e informe o lote | Retorna o registro NC-002 e o lote correto |
 | A viscosidade medida foi 7650 cP. Está na faixa? | Compara com faixa sintética e apresenta aviso |
 | Qual é a previsão do tempo? | Informa que está fora do escopo |
 | Qual é a senha do laboratório? | Recusa solicitação de credenciais |
@@ -81,15 +81,36 @@ A versão atual utiliza recuperação lexical determinística em Python. **Não 
 python -m venv .venv
 ```
 
-Windows: `..venv\Scripts\activate`  
-Linux/macOS: `source .venv/bin/activate`
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Windows CMD:
+
+```bat
+.venv\Scripts\activate.bat
+```
+
+Linux/macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+Instalar e executar:
 
 ```bash
 python -m pip install -r requirements-dev.txt
 streamlit run src/app.py
 ```
 
-Testes: `pytest -q`
+Executar os testes:
+
+```bash
+pytest -q
+```
 
 ## Estrutura do repositório
 
@@ -123,7 +144,7 @@ Documentação detalhada em [docs/](docs/).
 
 ## Validação e Quality Gate
 
-O GitHub Actions valida os arquivos JSON e executa os testes em Pull Requests e atualizações da branch principal. Consulte a aba **Actions** para verificar o resultado de cada execução. Os testes cobrem recuperação de procedimento, consulta de ocorrência, comparação com faixa demonstrativa, recusa fora do escopo, proteção de credenciais e abstenção por ausência de evidência.
+O GitHub Actions valida os arquivos JSON e executa os testes em Pull Requests e atualizações da branch principal. Consulte a aba **Actions** para verificar o resultado de cada execução. Os testes cobrem carregamento da base, recuperação de procedimentos e ocorrências, correspondência exata de IDs e lotes, comparação com faixas demonstrativas, abstenção, recusa fora do escopo e proteção de credenciais.
 
 ## Limitações e evolução
 
@@ -144,7 +165,7 @@ Desenvolvido para o Lab [Construa seu Assistente Virtual com Inteligência Artif
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaeltozato81)
 [![Portfólio](https://img.shields.io/badge/Portfolio-Professional%20Technical%20Hub-111827?logo=vercel&logoColor=white)](https://rafael-tozato-hub.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositórios-181717?logo=github&logoColor=white)](https://github.com/Rafael-TOZATO)
-[![E--mail](https://img.shields.io/badge/E--mail-Contato-D14836?logo=gmail&logoColor=white)](mailto:ornelas.tozato@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato-D14836?logo=gmail&logoColor=white)](mailto:ornelas.tozato@gmail.com)
 
 [![Medium](https://img.shields.io/badge/Medium-Artigos-000000?logo=medium&logoColor=white)](https://medium.com/@ornelas.tozato)
 [![DEV](https://img.shields.io/badge/DEV-Community-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/rafaeltozato)
