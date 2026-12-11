@@ -1,0 +1,4 @@
+id,data,produto,lote,propriedade,resultado,unidade,metodo
+LAB-001,2026-10-04,Tinta acrílica base água,LTA-26091,Viscosidade Brookfield,7650,cP,Método interno LAB-012
+LAB-002,2026-10-07,Tinta acrílica base água,LTA-26094,pH,9.8,adimensional,Método interno LAB-007
+LAB-003,2026-10-09,Tinta acrílica base água,LTA-26096,Densidade,1.28,g/mL,Método interno LAB-005

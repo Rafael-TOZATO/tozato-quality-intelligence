@@ -1,0 +1,4 @@
+id,data,produto,lote,etapa,descricao,resultado,unidade,status
+NC-001,2026-10-04,Tinta acrílica base água,LTA-26091,Envase,Viscosidade abaixo do limite,7650,cP,Aberta
+NC-002,2026-10-07,Tinta acrílica base água,LTA-26094,Laboratório,pH acima do limite,9.8,adimensional,Em investigação
+NC-003,2026-10-09,Tinta acrílica base água,LTA-26096,Recebimento,Densidade dentro da faixa,1.28,g/mL,Encerrada
