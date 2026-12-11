@@ -162,15 +162,12 @@ Desenvolvido para o Lab [Construa seu Assistente Virtual com Inteligência Artif
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaeltozato81)
-[![Portfólio](https://img.shields.io/badge/Portfolio-Professional%20Technical%20Hub-111827?logo=vercel&logoColor=white)](https://rafael-tozato-hub.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?logo=linkedin&logoColor=white)](https://br.linkedin.com/in/rafaeltozato81)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositórios-181717?logo=github&logoColor=white)](https://github.com/Rafael-TOZATO)
-[![E-mail](https://img.shields.io/badge/E--mail-Contato-D14836?logo=gmail&logoColor=white)](mailto:ornelas.tozato@gmail.com)
-
+[![DIO](https://img.shields.io/badge/DIO-Perfil%20e%20Projetos-6C2EB9)](https://web.dio.me/users/ornelas_tozato)
+[![Portfólio](https://img.shields.io/badge/Portfolio-Professional%20Technical%20Hub-111827?logo=vercel&logoColor=white)](https://rafael-tozato-hub.vercel.app/)
 [![Medium](https://img.shields.io/badge/Medium-Artigos-000000?logo=medium&logoColor=white)](https://medium.com/@ornelas.tozato)
 [![DEV](https://img.shields.io/badge/DEV-Community-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/rafaeltozato)
-[![Microsoft Learn](https://img.shields.io/badge/Microsoft%20Learn-Perfil-5E5E5E?logo=microsoft&logoColor=white)](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209)
-[![Agensi](https://img.shields.io/badge/Agensi-Creator%20Profile-5B4BDB)](https://www.agensi.io/creators/rafael-ornelas-tozato)
 
 </div>
 
