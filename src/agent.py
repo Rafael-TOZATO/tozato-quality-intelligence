@@ -114,6 +114,13 @@ def answer(question: str, knowledge: dict | None = None) -> str:
             "não devem ser usados para liberar lotes reais."
         )
 
+    # An unregistered property/limit must not fall through to a generic procedure.
+    if tokens & {"limite", "especificacao", "propriedade", "brilho"}:
+        return (
+            "Não encontrei evidência suficiente nos documentos carregados para responder "
+            "com segurança. Informe o produto, lote ou documento técnico vigente."
+        )
+
     occurrence_terms = {
         "lote", "viscosidade", "ph", "densidade", "ocorrencia", "nc",
         "resultado", "registro", "ensaio",
