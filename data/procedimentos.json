@@ -1,0 +1,42 @@
+[
+  {
+    "id": "POP-001",
+    "titulo": "Controle de produto não conforme",
+    "area": "Qualidade",
+    "revisao": "01",
+    "status": "vigente",
+    "conteudo": "Identificar e segregar o produto suspeito. Registrar lote, produto, quantidade, etapa, requisito não atendido e evidências. Bloquear a liberação até avaliação autorizada. Definir disposição documentada: retrabalho, concessão autorizada, devolução ou descarte. Verificar eficácia da ação e manter rastreabilidade."
+  },
+  {
+    "id": "POP-002",
+    "titulo": "Tratamento de reclamação de cliente",
+    "area": "Qualidade",
+    "revisao": "02",
+    "status": "vigente",
+    "conteudo": "Registrar reclamação, cliente, produto, lote, descrição e evidências. Avaliar risco e abrangência. Conter lotes potencialmente afetados. Investigar causa com método estruturado. Definir responsável, prazo e ação corretiva. Verificar eficácia antes de encerrar."
+  },
+  {
+    "id": "POP-003",
+    "titulo": "Controle de alterações em formulação",
+    "area": "P&D",
+    "revisao": "01",
+    "status": "vigente",
+    "conteudo": "Toda alteração de matéria-prima, fornecedor, proporção, processo ou especificação deve ser documentada. Avaliar impacto técnico e regulatório, planejar ensaios, comparar com padrão aprovado, registrar resultados e obter aprovação antes da implementação."
+  },
+  {
+    "id": "POP-004",
+    "titulo": "Liberação de lote",
+    "area": "Laboratório",
+    "revisao": "03",
+    "status": "vigente",
+    "conteudo": "Conferir identificação e rastreabilidade da amostra. Executar ensaios previstos na especificação vigente. Registrar método, equipamento, condição, resultado e unidade. Comparar com limites de aceitação. Resultado fora da especificação exige bloqueio e abertura de ocorrência. A liberação cabe à função autorizada."
+  },
+  {
+    "id": "POP-005",
+    "titulo": "Ação corretiva e análise de causa",
+    "area": "Qualidade",
+    "revisao": "01",
+    "status": "vigente",
+    "conteudo": "Descrever não conformidade com evidência objetiva. Aplicar contenção quando necessária. Investigar causa usando 5 Porquês ou Ishikawa, distinguir causa direta de causa sistêmica, planejar ação com responsável e prazo e confirmar eficácia com critério mensurável."
+  }
+]

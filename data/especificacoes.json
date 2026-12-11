@@ -1,0 +1,29 @@
+[
+  {
+    "produto": "Tinta acrílica base água — lote simulado",
+    "propriedade": "Viscosidade Brookfield",
+    "metodo": "Método interno LAB-012",
+    "unidade": "cP",
+    "min": 8000,
+    "max": 10000,
+    "observacao": "Valores sintéticos exclusivamente para demonstração; não são especificação industrial real."
+  },
+  {
+    "produto": "Tinta acrílica base água — lote simulado",
+    "propriedade": "pH",
+    "metodo": "Método interno LAB-007",
+    "unidade": "adimensional",
+    "min": 8,
+    "max": 9.5,
+    "observacao": "Valores sintéticos exclusivamente para demonstração; não são especificação industrial real."
+  },
+  {
+    "produto": "Tinta acrílica base água — lote simulado",
+    "propriedade": "Densidade",
+    "metodo": "Método interno LAB-005",
+    "unidade": "g/mL",
+    "min": 1.2,
+    "max": 1.35,
+    "observacao": "Valores sintéticos exclusivamente para demonstração; não são especificação industrial real."
+  }
+]
