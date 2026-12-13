@@ -172,3 +172,28 @@ Desenvolvido para o Lab [Construa seu Assistente Virtual com Inteligência Artif
 </div>
 
 <div align="center"><sub>TOZATO QUALITY INTELLIGENCE · Qualidade 4.0 · Dados · Engenharia · Inteligência Artificial</sub></div>
+
+---
+
+## Habilidade Agensi — TOZATO QUALITY INTELLIGENCE
+
+Este repositório também inclui uma habilidade compatível com o padrão aberto `SKILL.md`, preparada para uso em agentes de IA e distribuição pela plataforma Agensi.
+
+### Escopo da habilidade
+
+A habilidade apoia atividades de Qualidade Industrial, Controle e Garantia da Qualidade, Laboratório, Engenharia Química e P&D. Orienta consulta documental, análise de não conformidades, investigação de causas, estruturação de CAPA, avaliação documental de mudanças, revisão de procedimentos e organização de evidências.
+
+### Pacote
+
+- `SKILL.md`: instruções principais, fluxo operacional, escopo, critérios de evidência e limites.
+- `references/workflows-quality.md`: fluxos para NC, CAPA, ensaios, alterações e auditorias.
+- `references/templates.md`: modelos de registros, análises, planos e relatórios.
+- `references/evidence-and-safety.md`: rastreabilidade, tratamento de lacunas, segurança e limitações.
+- `references/glossary.md`: glossário técnico.
+
+### Limites comerciais e operacionais
+
+A habilidade gera orientação, análises e documentos para revisão humana. Não se conecta a ERP, QMS, LIMS, MES ou banco de dados, não executa ensaios e não realiza liberação autônoma de lotes. Os dados do protótipo original são sintéticos e não podem ser usados como critérios industriais reais. O comprador deve fornecer documentos e especificações vigentes para análises aplicadas ao seu contexto.
+
+O pacote de distribuição deve conter o arquivo `SKILL.md` na raiz do ZIP e a pasta `references/` com os materiais complementares.
+
